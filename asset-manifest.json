@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.879faffe.css",
-    "main.js": "/static/js/main.609f7d90.js",
+    "main.css": "/static/css/main.7a563ff1.css",
+    "main.js": "/static/js/main.bbbee57f.js",
     "static/js/453.498dfd89.chunk.js": "/static/js/453.498dfd89.chunk.js",
     "static/media/thailand.jpg": "/static/media/thailand.eb62879b06e1403da66b.jpg",
     "static/media/master-control-terminal-dark.png": "/static/media/master-control-terminal-dark.3c53fff7c53ea641e8f4.png",
@@ -16,13 +16,17 @@
     "static/media/college-import-after.png": "/static/media/college-import-after.2d566650e01e739e99d7.png",
     "static/media/Resume_GursahibSingh.pdf": "/static/media/Resume_GursahibSingh.1b82dc00c556d0ab91c0.pdf",
     "static/media/college-import-before.png": "/static/media/college-import-before.d1a0a9282ebb92939286.png",
+    "static/media/neutral-portrait.webp": "/static/media/neutral-portrait.4e824815fa4cc24a2b6a.webp",
+    "static/media/angle-sheet.webp": "/static/media/angle-sheet.7c4300da2291c40c72aa.webp",
+    "static/media/smiling-portrait.webp": "/static/media/smiling-portrait.7b09e8f8642a23e15e37.webp",
+    "static/media/full-body.webp": "/static/media/full-body.0ebcb0ee1f2868c563bd.webp",
     "index.html": "/index.html",
-    "main.879faffe.css.map": "/static/css/main.879faffe.css.map",
-    "main.609f7d90.js.map": "/static/js/main.609f7d90.js.map",
+    "main.7a563ff1.css.map": "/static/css/main.7a563ff1.css.map",
+    "main.bbbee57f.js.map": "/static/js/main.bbbee57f.js.map",
     "453.498dfd89.chunk.js.map": "/static/js/453.498dfd89.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.879faffe.css",
-    "static/js/main.609f7d90.js"
+    "static/css/main.7a563ff1.css",
+    "static/js/main.bbbee57f.js"
   ]
 }
