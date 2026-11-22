@@ -1,0 +1,238 @@
+.maya-feature {
+  margin: 0 0 38px;
+}
+
+.maya-feature > a,
+.maya-workflow {
+  background-color: var(--sheet);
+  background-image: radial-gradient(var(--line) .7px, transparent .7px);
+  background-size: 16px 16px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+
+.maya-feature > a {
+  display: block;
+  border-left: 3px solid var(--blue);
+  padding: clamp(20px, 3vw, 34px);
+}
+
+.maya-feature > a:hover,
+.maya-workflow a:hover {
+  border-color: var(--blue);
+}
+
+.work .maya-feature .eyebrow,
+.maya-workflow figcaption {
+  margin: 0 0 14px;
+  color: var(--blue);
+}
+
+.maya-feature h3 {
+  margin: 0 0 12px;
+  max-width: 22ch;
+  font-size: clamp(25px, 3vw, 38px);
+  line-height: 1.06;
+  letter-spacing: -.05em;
+}
+
+.maya-feature p:not(.eyebrow) {
+  margin: 0 0 16px;
+  max-width: 49ch;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.maya-feature-link {
+  font-size: 13px;
+  color: var(--blue);
+}
+
+.maya-feature > a:hover .maya-feature-link {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.maya-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: center;
+}
+
+.maya-header h1 {
+  max-width: 15ch;
+  font-size: clamp(38px, 6.25vw, 88px);
+  overflow-wrap: normal;
+  text-wrap: balance;
+}
+
+.maya-header .case-tagline {
+  max-width: 36ch;
+}
+
+.maya-header .case-intro {
+  margin-bottom: 0;
+}
+
+.maya-portrait,
+.maya-references figure {
+  margin: 0;
+  overflow: hidden;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+
+.maya-portrait img,
+.maya-references img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.maya-portrait figcaption,
+.maya-references figcaption {
+  padding: 12px;
+  color: var(--muted);
+  font: 11px/1.5 var(--mono);
+}
+
+.maya-workflow {
+  margin: 8px 0 60px;
+  padding: clamp(18px, 3vw, 32px);
+}
+
+.maya-workflow ul {
+  display: grid;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.maya-workflow ul {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.maya-workflow a {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  height: 100%;
+  padding: 16px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--blue);
+  border-radius: 3px;
+}
+
+.maya-workflow a strong {
+  font-size: 16px;
+}
+
+.maya-workflow a span {
+  color: var(--muted);
+  font: 11px/1.5 var(--mono);
+}
+
+.maya-trials {
+  margin: 22px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.maya-trials > div {
+  display: grid;
+  grid-template-columns: minmax(110px, 1fr) 2fr;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.maya-trials dt {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.maya-trials dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.maya-trials .mono {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--blue);
+}
+
+.maya-stack {
+  margin-bottom: 20px;
+}
+
+.maya-references {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.maya-references a {
+  display: block;
+}
+
+.maya-references a:focus-visible {
+  outline-offset: -4px;
+}
+
+.case-story .maya-pending {
+  color: var(--muted);
+  font: 11px/1.6 var(--mono);
+}
+
+.maya-plans {
+  padding-left: 1.25em;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.maya-plans li + li {
+  margin-top: 7px;
+}
+
+.maya-journal > .case-back {
+  margin-bottom: 36px;
+}
+
+@media (max-width: 800px) {
+  .maya-header {
+    grid-template-columns: 1fr;
+  }
+
+  .maya-portrait {
+    max-width: 460px;
+  }
+
+  .maya-workflow {
+    margin-bottom: 28px;
+  }
+
+  .maya-workflow ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .maya-header h1 {
+    font-size: clamp(36px, 10vw, 48px);
+  }
+
+  .maya-trials > div {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}

@@ -1,10 +1,12 @@
 import React from 'react';
 import ProjectScreenshot from './ProjectScreenshot';
 import EngineeringWork from '../projects/EngineeringWork';
+import { MayaFeature } from '../projects/MayaJournal';
 export default function SelectedWork() { return (<section className="work" id="work" aria-labelledby="work-heading">
           <div className="work-intro"><p className="eyebrow">02 / Things I’ve built</p>
           <h2 id="work-heading">From work. For fun.</h2></div>
           <div className="work-list">
+          <MayaFeature />
           <EngineeringWork />
           <div className="projects">
             <details className="project featured" id="project-terminal" open>

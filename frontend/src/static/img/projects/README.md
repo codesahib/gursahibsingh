@@ -28,3 +28,8 @@ Unmodified PNGs copied from the real applications' committed Playwright evidence
 League captures show one changed player, while its benchmark uses ten transfers. College captures use a subset of fixtures and show three accepted improved records, while the full benchmark reaches fourteen after one approval. Booking's retry-only screen has two duplicate rows; the full benchmark has three across multiple scenarios. The dedicated pages explain these different scenario states.
 
 The UI uses CSS viewports on summary images; clicking a case-study image opens its original full-size PNG. No image content or values were generated, retouched, or replaced.
+
+## Maya experiment media
+
+The `maya/` images are WebP copies of `natural_upscaled.png`, `profile.jpg`,
+`body.jpg`, and `profiles.jpg` from the local Maya reference set.
